@@ -1,54 +1,54 @@
 {
-  "daily_insight": "大模型应用层正从浅层的 Prompt 编排走向深度的智能体执行环境（Harness）与垂直系统工程，而底层的系统级开发依然是穿越 AI 炒作周期的最硬核护城河。警惕 GitHub 上的蹭热度爆款，把精力沉淀在可复现的底层代码与架构设计上。",
+  "daily_insight": "别被每天冒出来的大模型包装层搞得焦虑不堪，底层驱动、系统兼容层与具身感知才是难以被替代的硬功夫。在跟风调用API之外，多低头看看计算机系统与工程落地的真实壁垒。",
   "articles": [
     {
-      "title": "llm.asm：纯手写 x86-64 汇编实现的大模型推理与裸机系统",
+      "title": "foxhound: 基于Rust的Xbox Series到PC Windows兼容层",
       "source": "开源工程",
       "tag": "简历硬技能",
-      "summary": "完全抛弃 C 语言和 libc 等依赖，使用 100% 纯 x86-64 汇编实现了大模型推理引擎以及一个仅 22KB 的裸机可引导操作系统。",
-      "mentor_comment": "极其震撼的系统级工程示范。面试官早已看腻了简历上千篇一律调 LangChain 的水项目；如果你能吃透这个项目里 SIMD 向量指令手写矩阵乘法、裸机内存管理以及模型权重加载的底层机制，去面大模型基础架构（Infra）或端侧部署岗绝对是降维打击。切入点是先把它的 GEMM 汇编实现单步调试一遍。",
-      "url": "https://github.com/alesha-pro/llm.asm"
+      "summary": "一个用Rust实现的兼容层，能将Xbox专有Direct3D 12指令和着色器动态转译到PC端DXIL，并模拟控制台的内存和系统API。",
+      "mentor_comment": "这才是能让你在校招中脱颖而出的杀手级项目类型。图形API转译、指令映射、底层系统调用拦截，全是最扎实的计算机体系结构与系统编程考点。别去卷烂大街的Web管理系统了，看懂这种项目的显存管理和Shader转译逻辑，面试官会直接对你另眼相看。",
+      "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     {
-      "title": "TradingAgents：多智能体 LLM 金融交易决策框架",
-      "source": "学术前沿",
-      "tag": "简历硬技能",
-      "summary": "通过构建多智能体协同机制模拟宏观研判、数据挖掘与风险控制，解决单 Agent 难以处理复杂金融闭环决策的痛点。",
-      "mentor_comment": "很多在校生做 Agent 项目只会做‘闲聊客服’或套壳 RAG，缺乏工业级业务约束。这篇论文给出了多智能体在垂直专业领域（量化金融）落地的标准范式：明确的状态机、角色分工与置信度仲裁。非常适合作为高阶毕设或简历项目蓝本，建议重点吸收其 Agent 间通信协议与防幻觉检验逻辑。",
-      "url": "https://huggingface.co/papers/2412.20138"
+      "title": "Amazon Ergo: 亚马逊推出高效低成本开源权重模型",
+      "source": "行业讨论",
+      "tag": "技术风向标",
+      "summary": "亚马逊官方推出的低成本、高推理吞吐的开放权重模型，主打工业落地场景的极致性价比。",
+      "mentor_comment": "头部厂商卷模型性能的阶段正在迅速收敛，现在比拼的是单位Token成本与吞吐量。对在校生来说，不要妄想从头训大模型，学好vLLM、TensorRT-LLM等推理优化工具链，掌握模型量化与部署调优，才是进大厂算法工程岗最稳的切入点。",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
-      "title": "Harness^2：面向开放世界的递归智能体 Harness 进化框架",
+      "title": "LingBot-Map 2.0: 具有重整合机制的流式3D重建系统",
       "source": "学术前沿",
       "tag": "技术风向标",
-      "summary": "提出让 Agent 自主进化与重构其外部执行环境（Harness），突破固定脚手架无法适应开放世界复杂任务的瓶颈。",
-      "mentor_comment": "目前前沿工业界对 Agent 的认知已发生质变：决定上限的不再仅仅是底层模型（Base Model），而是外层的脚手架环境（Harness/Scaffolding）。大厂正在抢夺懂 Agent 评测、沙箱调度与动态工具链设计的工程人才。别再只把精力花在调 Prompt 上，去研究 Agent 如何监控自身调用并动态自适应环境，这才是技术风口。",
+      "summary": "针对传统流式3D重建单遍处理导致的累积误差痛点，提出层次化重整合机制以大幅提升大场景定位与建图精度。",
+      "mentor_comment": "具身智能和空间计算的核心基石依然是SLAM与3D表征。无论大模型如何演进，机器人对物理世界的几何级感知必不可少。学CV/具身方向的同学，紧跟SLAM与NeRF/3DGS融合算法，跑通开源代码并理解闭环修正，比盲目跟风搞多模态Prompt实际得多。",
+      "url": "https://huggingface.co/papers/2611.36099"
+    },
+    {
+      "title": "Harness^2: 面向开放世界自进化的递归Agent治理框架",
+      "source": "学术前沿",
+      "tag": "技术风向标",
+      "summary": "针对开放环境中Agent执行框架固化的问题，引入递归自我改进（RSI）机制，让Agent的运行脚手架能够自动化演进迭代。",
+      "mentor_comment": "现在业内普遍意识到，模型本身不是瓶颈，运行环境（Harness）和工程编排才是。想走Agent方向的学生，别停留在LangChain玩具级别，深入研究动态工具调度、状态机回滚和评估闭环，这才是大厂Agent落地中最稀缺的工程架构能力。",
       "url": "https://huggingface.co/papers/2610.14224"
     },
     {
-      "title": "PaperOrchestra：面向自动化科研论文撰写的多智能体框架",
+      "title": "PaperOrchestra: 用于学术论文自动化撰写的多智能体框架",
       "source": "学术前沿",
-      "tag": "技术风向标",
-      "summary": "将零散非结构化实验数据与材料通过多 Agent 编排协同，自动化完成文献调研与学术论文初稿合成。",
-      "mentor_comment": "不要把它当成偷懒写论文的作弊工具，它本质是长文本、高逻辑严密性场景下的多阶段自动化工作流方案。企业里做研报生成、司法文书合规审查都是完全相同的底层逻辑。学习切入点是看它如何把粗糙的大任务拆解为子目标，以及如何利用校验 Agent 进行文献与数据交叉比对。",
+      "tag": "行业噪音",
+      "summary": "通过多智能体协作将非结构化科研材料整合成论文草稿，试图解决AI论文生成与实验流程脱节、综述肤浅的难题。",
+      "mentor_comment": "典型的高概念玩具项目，听上去很炫，但工业界和学术界目前都不买账。这类多Agent写论文的逻辑无非是把几个Prompt串联成工作流，缺乏底层工程深度。千万别把它当成自己的毕业设计或者主打项目，面试官一眼就能看出含金量不足。",
       "url": "https://huggingface.co/papers/2604.05018"
     },
     {
-      "title": "VIctory：尝试在 PC 端运行 GTA VI 的兼容层项目",
-      "source": "开源工程",
-      "tag": "行业噪音",
-      "summary": "声称使用 Rust 构建 Xbox Series 兼容层，以实现在 PC 上提前运行 GTA VI 的高星开源项目。",
-      "mentor_comment": "典型利用未发售神作热度引发的开源圈炒作。GTA VI 连主机端都尚未正式发售与稳定解密，一个新生项目根本不可能凭空完成 Xbox 核心图形与内核的高性能转译。CS 学生要保持技术常识，切忌盲从 GitHub Star 榜单，把时间浪费在追逐噱头上；想学模拟器与兼容层，认认真真去看 Wine 或 RPCS3 的源码提交记录。",
-      "url": "https://github.com/Marvisak/VIctory"
-    },
-    {
-      "title": "Borland DOS 编译器：从历史原生二进制完全重构的工具链",
+      "title": "安全圈探讨：我们能否停止用漏洞制造过度恐慌与焦虑？",
       "source": "行业讨论",
-      "tag": "简历硬技能",
-      "summary": "通过深度逆向工程与二进制分析，完全基于原版二进制重构了经典 Borland DOS 编译器，实现可重现自举。",
-      "mentor_comment": "这是一堂顶级的编译原理与逆向实战公开课。当前行业严重缺乏懂编译器自举（Bootstrapping）、可重现构建（Reproducible Builds）和可执行文件底层格式的硬核程序员。如果你想走系统安全、基础架构或编译器研发方向，花三天时间读懂这个项目的重构思路，比在网上机械刷十道八股文更能让你理解计算机系统究竟是怎么运转的。",
-      "url": "https://github.com/abedegno/borland-reborn"
+      "tag": "行业噪音",
+      "summary": "资深安全研究员呼吁行业停止对普通漏洞进行夸大宣传与FUD营销，倡导回归理性的风险评估与防护实践。",
+      "mentor_comment": "搞安全或DevOps的同学注意：在真实企业研发中，安全讲究的是ROI和风险等级评估，而不是天天被媒体标题党吓得鸡飞狗跳。多看CVE的真实利用链分析，学会区分高危实战漏洞与理论边缘风险，这种务实的工程判断力才是大厂所看重的。",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/"
     }
   ],
-  "updated_at": "2026-11-29 16:32"
+  "updated_at": "2026-12-02 04:55"
 }
