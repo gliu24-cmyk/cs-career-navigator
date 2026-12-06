@@ -1,54 +1,54 @@
 {
-  "daily_insight": "别再被每天爆发的新名词搞得焦虑内耗了，大模型正在从狂热的概念炒作回归到工程落地与底层系统。守住编程基础、底层架构与端到端实操能力，远比追逐花哨的Prompt更有招聘竞争力。",
+  "daily_insight": "别再把时间浪费在调写死的 Agent 提示词上，底层系统与工程能力（Rust、C++、本地化模型部署）才是穿越炒作周期的铁饭碗。",
   "articles": [
     {
-      "title": "Lyra：单张 3060 Ti 消费级显卡手搓 326M 大模型全流程",
-      "source": "开源工程",
-      "tag": "简历硬技能",
-      "summary": "一个用消费级千元显卡从零预训练、微调到推理的 Decoder-only 完整开源大模型项目，打破了动辄需要集群算力才能学大模型的壁垒。",
-      "mentor_comment": "别再在简历上写调 OpenAI API 或做 LangChain 拼玩具了！CS学生如果吃透这个项目，搞清数据清洗、分词、从零构建 Transformer 算子到 SFT 的全链路，面试官问到分布式训练和底层架构时，你就是全场最有实操说服力的候选人。",
-      "url": "https://github.com/luka0x12/Lyra"
+      "title": "Freehand：苦涩的教训降临到 Agent 测试与运行框架",
+      "source": "学术前沿",
+      "tag": "技术风向标",
+      "summary": "指出现有 Agent 框架人为给模型设计了过多死板的规则与提示词，未来通用的动态探索方法必将淘汰这些过度设计。",
+      "mentor_comment": "别再热衷于在简历上写'精通 LangChain 提示词编排'了。框架过度人工干预迟早过时，面试官看重的是你对大模型调用底层机制、状态机设计和通用自适应逻辑的理解。",
+      "url": "https://huggingface.co/papers/2612.02442"
     },
     {
-      "title": "forma：专为 AI Agent 打造的 1.2MB 纯 Rust 3D 建模引擎",
+      "title": "Forma：专为 AI Agent 打造的 1.2MB 纯 Rust 极简无头 3D 建模引擎",
       "source": "开源工程",
       "tag": "简历硬技能",
-      "summary": "用纯 Rust 完全重写了无头 Blender，剥离了臃肿包袱，打包成仅 1.2MB、带 MCP 协议且能直接供 AI 调用的轻量 3D 边界表示建模引擎。",
-      "mentor_comment": "这是一个把『Rust 系统级开发 + 计算机图形学 + Agent 工具生态』完美结合的典范级项目。在校生如果想走图形学或系统工程方向，去读它的代码架构，学学如何把传统重型软件做极简重构并对齐现代 AI 协议，含金量极高。",
+      "summary": "用 Rust 重写了轻量级 3D 建模内核并集成 MCP 协议，让 AI 能够低延迟直接操控 3D 几何建模。",
+      "mentor_comment": "这就是顶级简历项目的范本：Rust 底层高性能 + 领域专业能力（3D 建模） + 对接 MCP（模型上下文协议）。把这类系统的架构吃透，比写十个调 API 的聊天网站管用得多。",
       "url": "https://github.com/wrong-nebula/forma"
     },
     {
-      "title": "WSM：在 Windows 桌面上原生运行 macOS 应用的 C++ 运行时",
+      "title": "WSM：在 Windows 桌面上原生无缝运行 macOS 应用程序的兼容运行时",
       "source": "开源工程",
       "tag": "简历硬技能",
-      "summary": "一款用现代 C++ 编写的后台运行时环境，让 macOS 应用能无缝集成并直接在 Windows 桌面上运行窗口应用。",
-      "mentor_comment": "这才是老牌 CS 极客该看的硬核项目。涉及逆向工程、跨平台系统调用劫持、ABI 兼容性与视窗渲染合成。能啃下哪怕其中一个子模块的原理，大厂系统开发、安全和底层研发岗位的面试横着走。",
+      "summary": "一个基于 C++ 的底层兼容运行时，解决了跨操作系统二进制与窗口界面的无缝兼容痛点。",
+      "mentor_comment": "如果你想进微软、腾讯、字节的基础架构或客户端引擎组，深挖这个项目的系统调用拦截、ABI 兼容和跨平台渲染机制，能在八股文横行的面试中瞬间降维打击对手。",
       "url": "https://github.com/mxhm11cr/WSM"
     },
     {
-      "title": "Freehand：苦涩的教训蔓延到智能体 Harness 架构",
-      "source": "学术前沿",
-      "tag": "技术风向标",
-      "summary": "论文揭示了当前为 Agent 手工硬编码大量提示词和规则的繁琐框架终将被更通用、端到端学习的方法淘汰，算力和通用方法再次胜出。",
-      "mentor_comment": "给沉迷在各种复杂 Agent 框架编排工作流的同学泼一盆冷水。不要花半年时间去精通某套复杂的死板规则库，大厂很快就会用端到端强化学习取代它。你的学习切入点应是模型自主演化机制与强化学习评测，而不是做‘提示词胶水工’。",
-      "url": "https://github.com/papers/2612.02442"
-    },
-    {
-      "title": "TradingAgents：多智能体 LLM 金融交易框架",
-      "source": "学术前沿",
-      "tag": "技术风向标",
-      "summary": "提出了一种面向金融垂直场景的多 Agent 协同交易架构，探索多模型分工决策与市场博弈机制。",
-      "mentor_comment": "多 Agent 到底怎么落地？别看空泛的闲聊机器人，去看金融这类强反馈、重数字分析的场景。建议以这个项目为切入点，研究多 Agent 状态同步、反思机制与环境回测，比跟风写个‘多角色聊天室’当毕业设计有价值得多。",
-      "url": "https://github.com/papers/2412.20138"
-    },
-    {
-      "title": "加州拟立法强制要求企业必须为客户提供人工客服支持",
+      "title": "深度讨论：本地端侧开源模型已经足够好用了",
       "source": "行业讨论",
       "tag": "技术风向标",
-      "summary": "美国加州推进新法案，防止企业用毫无用处的 AI 自动化客服完全替代真人服务，保障消费者获得人工支持的权利。",
-      "mentor_comment": "很多在校生被‘AI 即将替代所有初级岗位’的自媒体狂欢吓坏了。现实商业世界中，模型幻觉、合规风险与用户体验正在倒逼法律踩刹车。别盲信无脑自动化，做系统设计时，‘Human-in-the-loop’（人机协同）与兜底容错才是大厂工业落地的第一红线。",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+      "summary": "分析了现代量化技术与小参数开源模型的爆发，使得大部分生产任务无需依赖昂贵的商业闭源 API 即可在本地运行。",
+      "mentor_comment": "现在起步做项目，别动不动就绑定 OpenAI API。在简历中展现你用 llama.cpp、vLLM 进行模型端侧量化、低成本本地化部署的能力，是今年工程岗非常吃香的加分项。",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+    },
+    {
+      "title": "LLM 交互界面设计坏味道及避坑指南",
+      "source": "行业讨论",
+      "tag": "简历硬技能",
+      "summary": "盘点了当前主流 AI 产品中生搬硬套聊天框的糟糕 UX 习惯，并给出了如何做人机协同界面的实用方案。",
+      "mentor_comment": "全栈和前端同学注意：现在的招聘市场极其厌恶'套壳对话框'。去学怎么做流式反馈、多模态交互和结构化可编辑卡片，搞懂人机协同的 UI 细节才能证明你有产品交付思维。",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+      "title": "TradingAgents：面向金融交易场景的多智能体大模型协作框架",
+      "source": "学术前沿",
+      "tag": "行业噪音",
+      "summary": "尝试构建多 Agent 团队来模拟金融市场中的信息收集、分析与自动交易流程。",
+      "mentor_comment": "不要盲目复刻这种'金融 Agent 炒股'项目写在简历上，大厂风控与量化机构根本不认这种黑盒多 Agent。如果真对量化感兴趣，扎扎实实学高频系统、时序特征工程和 C++ 底层。",
+      "url": "https://huggingface.co/papers/2412.20138"
     }
   ],
-  "updated_at": "2026-12-05 16:34"
+  "updated_at": "2026-12-06 16:36"
 }
