@@ -1,54 +1,54 @@
 {
-  "daily_insight": "AI演进正在从‘卷模型参数’快速走向‘重塑底层软件工程与工具链’。不要为天天出现的商业八卦和新概念焦虑，死磕扎实的系统底层能力和Agent原生工程，才是你穿越周期的核心壁垒。",
+  "daily_insight": "别再把时间花在造复杂的Agent提示词脚手架或被热钱炒作的交易脚本上了。大模型的底层扩展能力终将碾碎过度设计的规则系统，回归底层系统级工程（如兼容层、安全架构）与真实代码重构能力，才是大厂缩招期最保值的硬实力。",
   "articles": [
     {
-      "title": "Sculta：专为AI Agent设计的1.2MB纯Rust轻量级3D建模引擎",
-      "source": "开源工程",
-      "tag": "简历硬技能",
-      "summary": "用超轻量Rust替代笨重的无头Blender，通过MCP协议与CLI让AI Agent能低成本、高并发地直接操控3D边界表示建模。",
-      "mentor_comment": "极其亮眼的AI Native系统工程项目！Rust + 3D B-rep + MCP Server，精准命中当下大厂最稀缺的复合技能。在校生别再堆砌无脑调用API的LangChain项目了，去吃透这个项目的架构与底层交互，学习如何把经典图形引擎改造为Agent原生工具，这能让你的简历在千篇一律中脱颖而出。",
-      "url": "https://github.com/wrong-nebula/sculta"
-    },
-    {
-      "title": "Freehand：‘苦涩的教训’正在降临Agent框架体系",
+      "title": "Freehand：当苦涩教训降临到智能体评测与框架",
       "source": "学术前沿",
       "tag": "技术风向标",
-      "summary": "揭示了主流Agent框架中人为预设的死板Prompt与固定调用流程，终将被端到端的大规模通用搜索与学习方法所淘汰。",
-      "mentor_comment": "警惕沉迷手搓复杂Agent Workflow的假勤奋！Rich Sutton著名的‘苦涩教训’再次应验：人工硬编码的工程技巧终究拼不过算力与通用机制。做科研或毕设的同学赶紧换思路，别花几个月在规则流上打补丁，多关注环境反馈建模、自省机制以及端到端训练才是正道。",
+      "summary": "指出现在很多Agent框架过度人为设计Prompt和复杂流程，但历史证明通用的强模型和算力最终会淘汰这些人为干预的“脚手架”。",
+      "mentor_comment": "别再迷信写长篇累牍的Prompt模版和嵌套套娃的Agent链条了，大厂现在看这些像看玩具。学点核心的：深入研究模型推理能力边界、通用环境交互协议（Function Calling）以及评估闭环，别花几个月给即将被模型自身能力覆盖的过度设计抬轿子。",
       "url": "https://huggingface.co/papers/2612.02442"
     },
     {
-      "title": "WSM：在Windows桌面上直接运行macOS应用的底层兼容层",
-      "source": "开源工程",
-      "tag": "简历硬技能",
-      "summary": "通过后台运行时与窗口集成机制，实现了在Windows系统上原生加载并运行macOS应用程序的跨平台底层支持。",
-      "mentor_comment": "这是最纯粹、最硬核的系统级C++与逆向工程实战。涉及操作系统调用转换、图形子系统混成和动态链接处理。如果你想走高性能客户端、跨平台引擎或基础软件路线，去读懂它的系统调用拦截和上下文管理实现，比刷100道算法题更能证明你的编程底蕴与解决复杂Bug的能力。",
-      "url": "https://github.com/mxhm11cr/WSM"
-    },
-    {
-      "title": "Nanolize：利用Agent消除开源库膨胀与AI生成的冗余代码",
+      "title": "Nanolize：用AI Agent解决代码膨胀痛点",
       "source": "学术前沿",
-      "tag": "技术风向标",
-      "summary": "针对开源项目多年累积的冗余抽象以及AI生成代码导致的体积膨胀，利用智能体自动化裁剪代码库，大幅削减Token开销与维护负担。",
-      "mentor_comment": "未来优秀工程师的价值不是‘让AI生成多少行代码’，而是‘懂如何约束和精简代码’。AI代码泛滥正在催生新的软件危机。对软件工程与大模型结合方向感兴趣的同学，切入点正是‘静态分析 + LLM裁剪’，去解决Token成本飙升与代码维护灾难，这是工业界极其看重的降本增效命题。",
+      "tag": "简历硬技能",
+      "summary": "开源项目积累了大量抽象和冗余兼容层，导致AI读代码Token成本剧增，该研究用Agent自动化瘦身和精简代码库。",
+      "mentor_comment": "大厂内部现在最头疼的就是历史包袱和Token费用双高。如果你能在简历里写一段“基于AST与Agent自动化精简老项目冗余抽象、压降测试Token开销30%”的真实经历，绝对在海投简历中秒杀一堆只会调用API写Demo的应届生。",
       "url": "https://huggingface.co/papers/2612.10354"
     },
     {
-      "title": "高德纳访谈：从Claude审视《计算机程序设计艺术》与经典算法",
-      "source": "行业讨论",
-      "tag": "技术风向标",
-      "summary": "计算机泰斗Donald Knuth就大语言模型对经典算法分析、程序可验证性以及人类逻辑思考方式的冲击展开深度对话。",
-      "mentor_comment": "当算法宗师开始认真审视大模型时，迷茫的学生应该彻底清醒：AI或许能秒写业务脚手架，但绝不能替代底层的离散数学、数据结构推演和逻辑自洽能力。越是生成式AI时代，Knuth所倡导的严谨算法思维越是稀缺，它是决定你成为系统架构师还是低阶调包侠的唯一分水岭。",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+      "title": "larp：Xbox Series到Windows D3D12图形兼容层",
+      "source": "开源工程",
+      "tag": "简历硬技能",
+      "summary": "纯系统级与图形底层的硬核项目，实现了主机底层指令/API向Windows Direct3D 12的运行时翻译与兼容。",
+      "mentor_comment": "这才是老牌大厂和图形引擎/系统架构岗最垂涎的硬核技能。别被满世界的AI应用冲昏头，精通HLSL、DirectX 12管线、底层内存与指令映射的人才在市场上极其稀缺。敢啃这种源码并跑通关键模块，面试官直接高看你一眼。",
+      "url": "https://github.com/larpcity/larp"
     },
     {
-      "title": "黄仁勋听证会参议员被曝收受Anthropic关联政治捐款",
+      "title": "HashiCorp披露HCP Terraform遭到未授权访问",
       "source": "行业讨论",
+      "tag": "技术风向标",
+      "summary": "云原生基础设施巨头CI系统被黑，暴露出基础设施即代码（IaC）链路上极其致命的供应链与凭证泄露风险。",
+      "mentor_comment": "做后端的同学别只顾着写CRUD业务逻辑。大厂极度缺真正懂CI/CD流水线安全、凭证隔离、最小权限原则的DevSecOps人才。面试聊系统设计时，主动阐述这类供应链攻击场景的纵深防御，是拉开你与普通应届生段位差距的关键。",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+    },
+    {
+      "title": "Vidu S3：消费级显卡实现实时交互与代码驱动的视频生成",
+      "source": "学术前沿",
+      "tag": "技术风向标",
+      "summary": "利用MoE架构在普通消费级GPU上跑出1080p实时交互式视频，打通了代码与端到端游戏画面的直接渲染。",
+      "mentor_comment": "多模态与游戏工程正在光速融合。对于做计算机视觉或图形学的学生，重点不再是无脑调参数训练扩散模型，而是端侧量化、MoE推理加速以及实时交互管线优化。往'低延迟推理'方向深挖，才是工业界最买单的技术点。",
+      "url": "https://huggingface.co/papers/2612.05429"
+    },
+    {
+      "title": "awesome-claude-trading：基于Claude的量化交易资源合集",
+      "source": "开源工程",
       "tag": "行业噪音",
-      "summary": "美国芯片政策听证会期间，多名议员被曝接受AI初创企业相关政治献金，引发社交媒体对政商利益绑架技术的讨论。",
-      "mentor_comment": "典型的巨头政治博弈与纯八卦，对于学生的技术成长毫无益处。很多同学整天在社交平台为科技巨头站队、跟风键政，面试时却连进程线程区别都答不清楚。切记：科技圈的热闹属于资本和媒体，只有写进仓库的Commit、亲手优化的系统性能，才是真正属于你自己的筹码。",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations"
+      "summary": "收集了一堆利用Claude做金融量化交易的提示词、脚本和策略资源列表。",
+      "mentor_comment": "典型被收割注意力的行业泡沫。大语言模型有严重的幻觉和延迟，根本不能替代严谨的时序量化策略，更不可能帮你轻松发财。在校生千万别把它当做毕设或求职硬技能来写，在大厂风控和量化私企面试官眼里，这纯属浮躁的脚本缝合怪。",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
     }
   ],
-  "updated_at": "2026-12-08 19:46"
+  "updated_at": "2026-12-09 22:42"
 }
