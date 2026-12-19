@@ -1,54 +1,54 @@
 {
-  "daily_insight": "别再把时间浪费在给大模型写一堆繁琐死板的Prompt规则上了；Agent框架正在经历极简原生化与多模态代码统一，夯实系统工程和底层调用能力才是穿越技术炒作的核心护城河。",
+  "daily_insight": "AI应用正从纸上谈兵的Prompt工程迅速转向系统工程与自动化Agent底层架设，别再死磕调优单条提示词，扎实的系统设计、跨平台交互与底层架构能力才是穿越技术周期的护城河。",
   "articles": [
     {
-      "title": "Freehand：Agent支架的“苦涩教训”与极简演进",
+      "title": "Freehand：Agent治理框架迎来算力与泛化算法的“苦涩教训”",
       "source": "学术前沿",
       "tag": "技术风向标",
-      "summary": "指出现有Agent框架过度依赖人工预设Prompt和固定工具集的弊病，倡导用通用的自适应计算代替人工规则。",
-      "mentor_comment": "别再把大量精力花在设计死板的Prompt工作流上了，那是一定会被更强底座模型淘汰的‘伪工程’。现在的切入点是搞清楚模型与环境交互的原生协议，重点掌握自主工具调用与动态规划逻辑。",
+      "summary": "指出当前大量人为死板设计的Agent工作流和提示框架终将被更通用、自主学习的方法淘汰，论证了Agent架构轻量化和通用化的必然趋势。",
+      "mentor_comment": "别再把简历写满僵硬的LangChain多步工作流了，大厂现在最怕招到只会堆规则模板的人。关注这篇论文能帮你跳出思维定势，多去思考如何让模型在最小约束环境下探索决策，这才是顶会和高级算法岗考察的深度。",
       "url": "https://huggingface.co/papers/2612.02442"
     },
     {
-      "title": "Qwen-SVG：纯代码表示统一视觉、语言与音频生成",
+      "title": "Harness^2：面向开放世界的递归式Agent治理与自进化框架",
       "source": "学术前沿",
       "tag": "技术风向标",
-      "summary": "将图像和声音统一转化为代码（如SVG/代码化格式）表征，用纯文本模型统一处理跨模态生成痛点。",
-      "mentor_comment": "这再次证明了‘代码是多模态最好表征’的趋势。在校生不要盲目去卷扩散模型的底层数学，多关注代码生成技术与多模态数据结构的转换逻辑，这对搞具身或多模态工程落地极具启发。",
-      "url": "https://huggingface.co/papers/2612.15631"
+      "summary": "提出通过递归自我改进（RSI）让AI代理在复杂开放世界中自主演进其执行骨架，突破静态框架的性能瓶颈。",
+      "mentor_comment": "Agent系统的自迭代是当下科研和工业界的核心研究方向。在校生如果想走LLM Agent研发路线，可以把切入点放在‘自动化反馈闭环’与‘自我演进环境设计’上，比做一个简单的客服套壳应用有价值得多。",
+      "url": "https://huggingface.co/papers/2610.14224"
     },
     {
-      "title": "freefall：开源语音与屏幕双驱动的 macOS Agent 框架",
+      "title": "360°-JEPA：仅凭隐空间表征预测掌握全景三维几何",
+      "source": "学术前沿",
+      "tag": "技术风向标",
+      "summary": "利用JEPA架构在球面上通过隐空间表征预测，实现无需像素级重构即可理解全景相机的3D几何空间关系。",
+      "mentor_comment": "非生成式视觉自监督学习（JEPA路线）是LeCun派系的主流阵地，做CV/3D感知的同学务必紧跟。切入点是搞清它与传统像素扩散模型在算力和表征上的本质差异，这在自动驾驶、具身智能视觉面试中属于高频拔高题。",
+      "url": "https://huggingface.co/papers/2612.22573"
+    },
+    {
+      "title": "Freefall：支持任意模型的macOS开源语音+屏幕多模态操作Agent",
       "source": "开源工程",
       "tag": "简历硬技能",
-      "summary": "一个支持任意底座大模型的开源桌面智能体，实现‘用户说话、模型操作屏幕并点击’的完整人机交互链路。",
-      "mentor_comment": "非常适合写进简历的高含金量项目类型。不要只跑一遍Demo，拆解它的OS底层事件捕获、屏幕坐标定位算法与语音流式低延迟调用机制，这才是面试官想问的系统工程细节。",
+      "summary": "开源替代OpenAI桌面Agent方案，将实时语音、屏幕感知与GUI点击控制打通，支持跨模型驱动桌面。",
+      "mentor_comment": "这是极佳的工程型实战项目。想在简历上体现工程能力的同学，拉下源码去啃它的系统调用、OCR与GUI坐标对齐、低延迟语音流水线。把这一套系统级交互打磨进简历，面试官会认为你具备做跨模态落地的真功夫。",
       "url": "https://github.com/walidboulanouar/freefall"
     },
     {
-      "title": "awesome-free-ai-apis：全网免费 AI API 聚合生态库",
+      "title": "Opensky：跨平台桌面级语音与文本AI操控开源工具",
       "source": "开源工程",
       "tag": "简历硬技能",
-      "summary": "整理了89家服务商、近500个免付费大模型接口资源，解决学生党搞项目开发缺乏Token预算的痛点。",
-      "mentor_comment": "别总拿‘没有GPU、买不起API’当不写工程项目的借口。利用这些免费资源，快速搭建自己的RAG系统或Agent练手项目，先让代码跑起来比什么都重要。",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+      "summary": "基于JS/TS实现的跨平台开源桌面操控Agent，支持接入云端大模型或本地通过Ollama与Whisper实现完全离线控制。",
+      "mentor_comment": "做前端或全栈的同学千万别觉得自己只能写Web后台。这个项目展示了如何用Electron/Node驱动OS交互与本地模型编排。研究其离线推理集成方案与权限处理，能直接转化为你作品集里亮眼的端侧AI项目。",
+      "url": "https://github.com/saadkamal/opensky"
     },
     {
-      "title": "Gemini Titanium：面向前沿网络防御的专业大模型架构",
-      "source": "行业讨论",
-      "tag": "技术风向标",
-      "summary": "谷歌专门针对前沿网络空间攻防与安全场景研发的强化防御级AI大模型。",
-      "mentor_comment": "AI与网络攻防结合是未来五年大厂的刚需岗位。网安或计网方向的在校生别只看传统渗透，深入了解LLM如何辅助自动化漏洞挖掘、代码审计，这会成为你的差异化求职王牌。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-    },
-    {
-      "title": "美光与苹果扩大合作：本土制造内存供应链落地",
+      "title": "Wix锁定账户并侵占用户.com域名事件",
       "source": "行业讨论",
       "tag": "行业噪音",
-      "summary": "苹果与美光达成进一步合作，在美本土扩产并采购下一代移动与端侧设备内存芯片。",
-      "mentor_comment": "地缘政治与硬件供应链宏观新闻，跟应届生CS求职关系不大，不要沉迷在论坛指点江山，老老实实把计组、OS和手写LeetCode弄明白才最实在。",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      "summary": "用户在平台转移域名遭遇退款、封号并被平台强占所有权，引发开发者对平台锁定与资产归属风险的广泛声讨。",
+      "mentor_comment": "别只当八卦看，这提醒你工程实践中‘基础设施解耦’与‘数据主权’的现实残酷性。做毕业设计或独立开发时，核心资产（DNS解析、凭证存储）绝不要无脑托付给单一SaaS平台，理解底层的网络基础设施协议才能让你少踩坑。",
+      "url": "https://news.ycombinator.com/item?id=50962809"
     }
   ],
-  "updated_at": "2026-12-16 18:17"
+  "updated_at": "2026-12-19 13:31"
 }
