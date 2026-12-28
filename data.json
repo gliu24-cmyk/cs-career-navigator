@@ -1,54 +1,54 @@
 {
-  "daily_insight": "当前AI浪潮正从基座模型内卷全面转向Agent系统级落地与工程减负，别被算力狂潮的外围八卦带偏节奏，学好一门底层编译型语言并吃透工程架构才是校招的核心护城河。",
+  "daily_insight": "技术浪潮从单纯拼模型参数，转向深入数据预处理、工程落地的瘦身与底层系统安全。不要被花哨的视觉Demo冲昏头脑，能扎根复杂工程场景、守住系统可靠性的人才是招聘市场的硬通货。",
   "articles": [
     {
-      "title": "Alma：跨平台多端 AI Agent 交互与执行环境",
-      "source": "开源工程",
+      "title": "MinerU2.5：解耦架构的高效高分辨率文档解析视觉语言模型",
+      "source": "学术前沿",
       "tag": "简历硬技能",
-      "summary": "用 Go 语言编写的跨平台 AI Agent 底层执行框架与客户端，解决了 Agent 在各端设备协同调用的工程集成难题。",
-      "mentor_comment": "别再用 Python 写几个玩具级的 API 搬运脚本了。去深入研读这个项目如何用 Go 语言实现跨平台执行流管理与多端调度，把这类工业级系统集成项目吃透写进简历，面试官会直接高看你一眼。",
-      "url": "https://github.com/yetone/alma"
+      "summary": "采用粗细粒度解耦的两阶段解析策略，用仅1.2B的小参数量高效解决复杂版面PDF及高分辨率文档的高精度提取痛点。",
+      "mentor_comment": "准备走大模型与RAG应用方向的同学必看。企业落地Agent最卡脖子的就是脏数据清洗，面试官问你'多栏学术排版PDF如何无损抽取'，你能把这套解耦架构讲透，比背几十个Prompt调试技巧管用得多。",
+      "url": "https://huggingface.co/papers/2509.22186"
     },
     {
-      "title": "Smooth：基于 Rust 构建的 Windows 11 轻量桌面与窗口管理器",
-      "source": "开源工程",
-      "tag": "简历硬技能",
-      "summary": "利用 Rust 编写的 Windows 11 系统级状态栏、窗口切换器与启动面板，解决了原生 UI 笨重卡顿且不可定制的痛点。",
-      "mentor_comment": "很多在校生学 Rust 仅停留在刷语法糖或做 LeetCode。这个项目是切入 Windows 底层 API、事件循环和高性能桌面渲染的极佳范例，试着去阅读它的源码并提交一个修复 PR，这比写单纯的 Rust 小工具管用十倍。",
-      "url": "https://github.com/fursonek/smooth"
-    },
-    {
-      "title": "Harness^2：面向开放环境的递归自优化 Agent 架构",
+      "title": "Nanolize：借助智能体为代码库自动瘦身与降本",
       "source": "学术前沿",
       "tag": "技术风向标",
-      "summary": "提出了一种双层递归进化机制，通过自动化迭代与脚手架更新，突破了 Agent 在开放世界中难以自演进的瓶颈。",
-      "mentor_comment": "未来的高阶 Agent 开发不是天天调 Prompt，而是设计具备反馈回路与状态演进的系统。读这篇论文不要死磕理论证明，重点学习它如何把复杂的 Agent 行为抽象为自优化的软件工程架构。",
-      "url": "https://huggingface.co/papers/2610.14224"
-    },
-    {
-      "title": "利用 Agent 精简代码：破解历史代码膨胀与 Token 消耗陷阱",
-      "source": "学术前沿",
-      "tag": "技术风向标",
-      "summary": "针对开源代码过度封装导致 Coding Agent 上下文 Token 费用飙升的问题，提出用专用 Agent 对代码进行深度精简与架构重构。",
-      "mentor_comment": "痛点找得极为刁钻且直击行业命门。大模型写代码让现代工程越来越臃肿，'静态代码分析 + AST 语法树重构 + 极致工程瘦身' 将是极具含金量的复合能力，非常适合作为毕业设计或深度技术专题来做。",
+      "summary": "针对开源代码过度抽象与AI生成代码激增带来的上下文成本痛点，通过Agent自动精简无用功能和兼容层以降低Token开销。",
+      "mentor_comment": "未来软件工程不仅考验写代码，更考验如何管理膨胀代码以适应LLM上下文。关注这类代码重构与Token成本优化技术，能为你打开下一代AI研发工具链的视野，也是高质量毕业设计或学术大创的绝佳切入点。",
       "url": "https://huggingface.co/papers/2612.10354"
     },
     {
-      "title": "Namios：比 Nix 更简单轻量的新一代环境与包管理方案",
-      "source": "行业讨论",
+      "title": "Smooth：基于 Rust 编写的 Windows 11 现代化系统组件与启动器",
+      "source": "开源工程",
       "tag": "简历硬技能",
-      "summary": "针对 Nix 语法复杂晦涩、构建缓慢的问题，设计了一套更加平滑友好的声明式可重现开发环境。",
-      "mentor_comment": "大厂面试常拿环境隔离、容器底层和构建系统来考察基础。别只当个只会装环境的搬砖工，搞清楚环境隔离背后的沙盒机制、文件系统链接与声明式配置原理，你的系统工程底蕴会立刻显现出来。",
-      "url": "https://namios.dev/#"
+      "summary": "使用纯 Rust 构建的极简高性能 Windows 11 状态栏、控制面板和窗口切换器，解决了系统原生组件臃肿慢卡的问题。",
+      "mentor_comment": "学习 Rust 绝不能停留在刷 LeetCode 语法糖。去精读这个项目的源码，学习它如何安全调用底层操作系统API、如何处理事件循环和无锁状态同步。把这种系统级实战写进简历，含金量直接拉满。",
+      "url": "https://github.com/fursonek/smooth"
     },
     {
-      "title": "佐治亚州居民因 AI 数据中心基建扩张遭遇征地",
+      "title": "Alma：跨平台的 AI Agent 调度引擎与 GUI 客户端",
+      "source": "开源工程",
+      "tag": "简历硬技能",
+      "summary": "基于 Go 语言开发、覆盖移动端与桌面端的 AI Agent 执行与管理底座，解决了智能体多平台部署与统一交互调度的难题。",
+      "mentor_comment": "Go 语言结合 AI Agent 架构是目前后端转型与实习找工的绝对风口。大厂生产环境需要兼顾并发与跨平台调度的落地框架，仔细研究其任务生命周期管理与IPC通信，能让你在后端校招面试中脱颖而出。",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "title": "Ansible 官方仓库遭严重入侵事件深度解析",
+      "source": "行业讨论",
+      "tag": "技术风向标",
+      "summary": "自动化运维基石 Ansible Galaxy 遭受供应链攻击，暴露出当代基础设施对第三方包依赖与流水线安全的脆弱性。",
+      "mentor_comment": "搞后端、云原生和DevOps的同学必须敲响警钟。大厂对应届生的要求早已超越'能写CRUD'，而是看重系统安全性与架构敬畏心。面试中若能借此类真实事故阐述依赖审计与权限收敛思路，会显得极具工程成熟度。",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "title": "基于 Three.js 实现的黏土定格动画特效",
       "source": "行业讨论",
       "tag": "行业噪音",
-      "summary": "讲述了普通家庭因算力基础设施征用土地而失去住所的社会新闻，呈现出 AI 算力狂飙下的现实矛盾。",
-      "mentor_comment": "这类属于典型的行业社会学八卦，除了给读者提供谈资和加剧焦虑外，对学生的代码能力、算法储备和求职就业没有任何帮助。少花时间在推特上围观情绪宣泄，多花时间静心打磨核心技能。",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946"
+      "summary": "一个利用 WebGL 和 Three.js 着色器复现定格黏土质感的纯前端渲染趣味玩具。",
+      "mentor_comment": "酷炫但不实用，切莫将此类视觉 Demo 当成前端求职的核心底牌。除非瞄准极其垂直的 Web3D 动画岗，否则绝大部分团队考察的是框架设计、网络性能、组件工程化。看看热闹激发兴趣可以，别在此类调参上消耗关键备战时间。",
+      "url": "https://github.com/fournarin/claymation"
     }
   ],
-  "updated_at": "2026-12-26 14:28"
+  "updated_at": "2026-12-28 18:07"
 }
